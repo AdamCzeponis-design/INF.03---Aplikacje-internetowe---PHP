@@ -9,16 +9,13 @@
 <form method="post">
     <!-- 1. CHECKBOX (Logika True/False) -->
     <p>
-        <label>
-            <input type="checkbox" name="zgoda_marketing" value="1">
-            Chce otrzymywac newsletter (opcjonalnie)
-        </label>
+        <label for="zgoda">Chce otrzymywac newsletter (opcjonalnie) </label>
+            <input type="checkbox" name="zgoda_marketing" value="1" id="zgoda">
     </p>
-
     <!-- 2. RADIO (Wybor jednej opcji) -->
     <p>Metoda platnosci:<br>
-        <label><input type="radio" name="platnosc" value="blik" checked> BLIK</label><br>
-        <label><input type="radio" name="platnosc" value="karta"> Karta platnicza</label>
+<label for="blik"> BLIK</label><input type="radio" name="platnosc" value="blik" id="blik" checked><br>
+<label for="platnosc">Karta platnicza</label><input type="radio" name="platnosc" value="karta" id="platnosc">
     </p>
 
     <!-- 3. SELECT (Lista rozwijana) -->
