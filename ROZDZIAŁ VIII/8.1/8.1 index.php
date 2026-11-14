@@ -8,8 +8,8 @@
 
     <!-- Formularz wysyla dane do tego samego pliku (brak action) -->
     <form method="post">
-        <label>Podaj rok urodzenia:</label>
-        <input type="number" name="rok_urodzenia">
+        <label for="rok">Podaj rok urodzenia:</label>
+        <input type="number" name="rok_urodzenia" id="rok">
         <input type="submit" value="Oblicz">
     </form>
 
