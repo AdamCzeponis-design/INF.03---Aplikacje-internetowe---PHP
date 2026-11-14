@@ -1,6 +1,7 @@
 <form method="post">
-    <label><input type="checkbox" name="karta_klubowa" value="tak"> Mam karte klubowa</label>
+    <label for="karta">Mam karte klubowa</label>
     <button type="submit">Oblicz rabat</button>
+    <input type="checkbox" name="karta_klubowa" value="tak" id="karta">
 </form>
 
 <?php
