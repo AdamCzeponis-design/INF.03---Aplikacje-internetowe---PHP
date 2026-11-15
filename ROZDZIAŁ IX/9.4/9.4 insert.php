@@ -7,9 +7,11 @@
 <body>
     <h2>Dodawanie nowego produktu</h2>
     <form action="" method="post">
-        <label>Nazwa produktu: <input type="text" name="nazwa" required></label><br><br>
-        <label>Cena (PLN): <input type="number" step="0.01" name="cena" required></label><br><br>
-        <button type="submit" name="dodaj">Dodaj do bazy</button>
+    <label for="nazwa">Nazwa produktu: </label><input type="text" name="nazwa" id="nazwa" required>
+    <br><br>
+    <label for="cena">Cena (PLN):</label> <input type="number" step="0.01" name="cena" id="cena" required>
+    <br><br>
+    <button type="submit" name="dodaj">Dodaj do bazy</button>
     </form>
     <?php
         if (isset($_POST['dodaj'])) {

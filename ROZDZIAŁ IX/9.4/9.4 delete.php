@@ -7,7 +7,8 @@
 <body>
     <h2>Usuwanie produktu z bazy</h2>
     <form action="" method="post">
-        <label>Podaj ID produktu do usuniecia: <input type="number" name="id_produkty" required></label>
+        <label for="produkt">Podaj ID produktu do usuniecia: </label>
+            <input type="number" name="id_produkty" id="produkt" required>
         <button type="submit" name="usun">Usun produkt</button>
     </form>
     <?php
