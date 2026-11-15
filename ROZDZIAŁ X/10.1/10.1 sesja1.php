@@ -24,8 +24,10 @@
 </head>
 <body>
     <form method="post">
-        <label>Login: <input type="text" name="login" required></label><br><br>
-        <label>Haslo: <input type="password" name="haslo" required></label><br><br>
+        <label for ="login">Login:</label> 
+        <input type="text" name="login" id="login" required><br><br>
+        <label for="haslo">Haslo:</label> 
+        <input type="password" name="haslo" id="haslo" required><br><br>
         <button type="submit" name="zaloguj">Zaloguj sie</button>
     </form>
 </body>
